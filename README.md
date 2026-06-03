@@ -1,0 +1,3 @@
+# Im Zeichen des Kreuzes
+
+Gnade mit euch und Friede von Gott, dem Vater, und von Jesus Christus, unserem Herrn! Liebe Schwestern und Brüder in Jesus Christus, Sein Bild thront unübersehbar über der geschäftigen Hafenstadt Korinth. Sein Tempel --…
