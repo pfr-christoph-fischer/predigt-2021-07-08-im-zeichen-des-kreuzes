@@ -9,7 +9,7 @@ series: Trinitatiszeit 2021
 summary: "Gnade mit euch und Friede von Gott, dem Vater, und von Jesus Christus, unserem Herrn! Liebe Schwestern und Brüder in Jesus Christus, Sein Bild thront unübersehbar über der geschäftigen Hafenstadt Korinth. Sein Tempel --…"
 source: pfarrplaner
 source_id: "170@www.pfarrplaner.de"
-cover: cover.jpg
+cover: im-zeichen-des-kreuzes.jpg
 cover_alt: "Titelbild zur Predigt \"Im Zeichen des Kreuzes\"."
 legacy_id: 170
 events:
